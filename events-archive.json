@@ -13224,22 +13224,6 @@
    ]
   },
   {
-   "title": "CAYA Milonga in Durham — Durham, NC",
-   "date": "2026-11-27",
-   "time": "19:00",
-   "end": "00:00:00",
-   "stage": "Move with Grace",
-   "url": "https://tangosage.com/caya-milonga",
-   "type": "milonga",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Durham, NC",
-   "geo": [
-    35.9967,
-    -78.9018
-   ]
-  },
-  {
    "title": "Catch Me If You Can... - Class+Milonga - Special Guest Maestro Aldo Romero and DJ Tejas (PDX) — Seattle, WA",
    "date": "2026-11-27",
    "time": "19:30",
@@ -13352,38 +13336,6 @@
    ]
   },
   {
-   "title": "BREAK - Tango Practice Corner Tango — Salt Lake City, UT",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "end": "22:00:00",
-   "stage": "2505 S State St",
-   "url": "https://wasatchtango.org/",
-   "type": "practica",
-   "venue": "Mountain West",
-   "tz": "America/Denver",
-   "place": "Salt Lake City, UT",
-   "geo": [
-    40.7596,
-    -111.8868
-   ]
-  },
-  {
-   "title": "4th Friday Alternative Music BEG. Class — Washington, DC",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "end": "21:00:00",
-   "stage": "18 Roth St.",
-   "url": "https://sites.google.com/site/dctangocalendar/tango-brillante-alternative-music",
-   "type": "class",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Washington, DC",
-   "geo": [
-    38.8951,
-    -77.0364
-   ]
-  },
-  {
    "title": "Milonga - Tango Libre — Montréal, QC",
    "date": "2026-11-27",
    "time": "20:15",
@@ -13477,6 +13429,423 @@
    "geo": [
     38.8951,
     -77.0364
+   ]
+  },
+  {
+   "title": "Spontaneous Saturday Social — Durham, NC",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://calendar.google.com/calendar/embed?src=triangletango10%40gmail.com",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Durham, NC",
+   "geo": [
+    35.9967,
+    -78.9018
+   ]
+  },
+  {
+   "title": "Late Night Cambalache Milonga-- w/guest DJ — Boston, MA",
+   "date": "2026-11-28",
+   "time": "",
+   "stage": "Dance Union",
+   "url": "http://www.bostontango.org",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "Boston, MA",
+   "geo": [
+    42.3588,
+    -71.0578
+   ]
+  },
+  {
+   "venue": "Festivals & Marathons",
+   "title": "Toronto Tango Experience Marathon — Toronto, ON",
+   "url": "https://tangofestivals.net/location/canada/",
+   "type": "festival",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Toronto, ON",
+   "geo": [
+    43.6535,
+    -79.3839
+   ]
+  },
+  {
+   "venue": "Festivals & Marathons",
+   "title": "Soda City Tango Weekend — West Columbia, SC",
+   "url": "https://tangofestivals.net/location/united-states/",
+   "type": "festival",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "West Columbia, SC",
+   "geo": [
+    33.9919,
+    -81.064
+   ]
+  },
+  {
+   "title": "Mariela's Practica — New York, NY",
+   "date": "2026-11-28",
+   "time": "11:00",
+   "end": "14:00:00",
+   "stage": "Emmanuel Pierre-Antoine Dance Studio",
+   "url": "https://tango-flow.com/",
+   "type": "practica",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Tangueria — Montréal, QC",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "6396 Rue St-Hubert",
+   "url": "http://www.tangueria.org/",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practilonga - Tango Club Rive Nord — Montréal, QC",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "Grand Studio",
+   "url": "https://tangoclubrivenord.com/practilonga-2/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practica - Tango Rico — Montréal, QC",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "end": "16:00:00",
+   "stage": "1154 Av. Victoria studio u",
+   "url": "https://tangorico.com/boutique/fr/Evenement/la-practica-de-tango-rico-a-st-lambert-p435c97/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - Beg. Level 1 series — Washington, DC",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "VTS Pop-up Práctica and Tango Shoes Market — Washington, DC",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "end": "17:00:00",
+   "stage": "303C Mill St NE",
+   "url": "https://calendar.google.com/calendar/embed?src=4vt5bq8tisa5vka79l0f6v5av4%40group.calendar.google.com",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - BEG. Level 1 series — Washington, DC",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Practica - Las Piernas — Montréal, QC",
+   "date": "2026-11-28",
+   "time": "14:30",
+   "end": "17:30:00",
+   "stage": "2019 Rue Moreau",
+   "url": "https://laspiernastango.ca/#nos-activities",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Beginner's Tango at La Casa de Baile — Washington, DC",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "end": "16:30:00",
+   "url": "https://sites.google.com/site/dctangocalendar/la-casa-de-baile",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington Open Práctica — Washington, DC",
+   "date": "2026-11-28",
+   "time": "15:00",
+   "end": "16:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Practilonga at Grace and St. Peters — Washington, DC",
+   "date": "2026-11-28",
+   "time": "16:00",
+   "end": "19:00:00",
+   "stage": "Grace & St. Peter's Church",
+   "url": "https://calendar.google.com/calendar/embed?src=4vt5bq8tisa5vka79l0f6v5av4%40group.calendar.google.com",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "On Break- Jacqueline’s Class & Práctica — Washington, DC",
+   "date": "2026-11-28",
+   "time": "16:00",
+   "end": "18:30:00",
+   "stage": "4710 N Chambliss St",
+   "url": "https://sites.google.com/site/dctangocalendar/lincolnia",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Intermediate Tango (Vals) at La Casa de Baile — Washington, DC",
+   "date": "2026-11-28",
+   "time": "17:00",
+   "end": "18:30:00",
+   "url": "https://sites.google.com/site/dctangocalendar/la-casa-de-baile",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Práctica at La Casa de Baile — Washington, DC",
+   "date": "2026-11-28",
+   "time": "18:30",
+   "end": "21:00:00",
+   "url": "https://sites.google.com/site/dctangocalendar/la-casa-de-baile",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Absolute Beginner Tango Taster — Salt Lake City, UT",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "end": "20:00:00",
+   "stage": "E. W. Garbett Center for Choral Studies",
+   "url": "https://twoflametango.com/events/milongas",
+   "type": "class",
+   "venue": "Mountain West",
+   "tz": "America/Denver",
+   "place": "Salt Lake City, UT",
+   "geo": [
+    40.7596,
+    -111.8868
+   ]
+  },
+  {
+   "title": "Thanksgiving Milonga — Austin, TX",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "end": "22:00:00",
+   "stage": "Austin Uptown Dance",
+   "url": "https://austintango.org/",
+   "type": "milonga",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Milonga Fábrica — Washington, DC",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "end": "23:00:00",
+   "stage": "5130 Wilson Blvd",
+   "url": "https://sites.google.com/site/dctangocalendar/milonga-fabrica",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Live Performance: Los Ganchos Prohibidos — Salt Lake City, UT",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "end": "23:00:00",
+   "url": "https://twoflametango.com/events/milongas",
+   "type": "milonga",
+   "venue": "Mountain West",
+   "tz": "America/Denver",
+   "place": "Salt Lake City, UT",
+   "geo": [
+    40.7596,
+    -111.8868
+   ]
+  },
+  {
+   "title": "Dancegiving Ball - DJs Eduardo and Michelle — Seattle, WA",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "end": "00:00:00",
+   "url": "https://www.allseattletango.com/",
+   "type": "milonga",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "Brooklyn Pride Milonga — New York, NY",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "end": "00:00:00",
+   "stage": "1138 Eastern Parkway",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Saturday Night Milonga at Dance Underground DJ: Tony Fan — Seattle, WA",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "end": "00:00:00",
+   "url": "https://www.allseattletango.com/",
+   "type": "milonga",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "Speakeasy Milonga — New York, NY",
+   "date": "2026-11-28",
+   "time": "20:30",
+   "end": "01:00:00",
+   "stage": "Prototype 237",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Studio Tango — Montréal, QC",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "end": "02:00:00",
+   "stage": "7755 boul St Laurent",
+   "url": "https://studiotango.ca/milonga-products/saturday-night-the-tsc-milonga",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
    ]
   }
  ]
