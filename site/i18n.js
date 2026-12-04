@@ -131,6 +131,7 @@
     'Cookies, analytics and ads': 'Cookies, analítica y anuncios', 'Privacy': 'Privacidad',
     'Embed': 'Insertar', 'Events widget': 'Widget de eventos', 'Data feeds': 'Datos', 'Filter links': 'Enlaces con filtro',
     'Drop these two lines into any page and the next events render in place. Style it with the': 'Pega estas dos líneas en cualquier página y los próximos eventos aparecen ahí. Dale estilo con las clases CSS',
+    'Drop these two lines into any page and the next events render in place — the events your filters show right now. Style it with the': 'Pega estas dos líneas en cualquier página y los próximos eventos aparecen ahí: los que muestran tus filtros ahora. Dale estilo con las clases CSS',
     'CSS classes.': '.',
     'The raw data behind this page, fetchable from anywhere (CORS is open):': 'Los datos de esta página, accesibles desde cualquier sitio (CORS abierto):',
     'JSON feed': 'feed JSON', 'iCalendar feed': 'feed iCalendar',
