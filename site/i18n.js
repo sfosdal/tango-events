@@ -90,6 +90,8 @@
     'The festivals and marathons only': 'Solo los festivales y las maratones',
     'Neighborhood': 'Barrio', 'Capacity > 2K': 'Aforo > 2K',
     'Only Sold Out': 'Solo agotados', 'Include Holidays': 'Incluir feriados',
+    'Night Out': 'De noche', 'The events that start at 4 PM or later, late shows too': 'Los eventos que empiezan a las 16 h o más tarde, también los de trasnoche',
+    'the events from 4 PM on': 'los eventos desde las 16 h',
     'Festivals & Tours': 'Festivales y viajes', 'Event Type': 'Tipo de evento', 'Home Teams': 'Equipos locales', 'Festivals': 'Festivales',
     'Show All': 'Mostrar todo', 'Hide All': 'Ocultar todo', 'Show': 'Mostrar', 'Hide': 'Ocultar',
     // the rows (city.js keys them by these names, so they are put into Spanish on the page only)
