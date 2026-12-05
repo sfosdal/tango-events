@@ -16167,6 +16167,464 @@
     38.8951,
     -77.0364
    ]
+  },
+  {
+   "venue": "Buenos Aires Tours",
+   "type": "tour",
+   "url": "https://allevents.in/buenos-aires/the-tango-adventure-to-buenos-aires-december-2026/200029206921015",
+   "title": "The Tango Adventure to Buenos Aires · Silvia Askenazi Tango (San Pedro, CA) — Buenos Aires, Argentina",
+   "date": "2026-12-04",
+   "time": "",
+   "place": "Buenos Aires, Argentina",
+   "geo": [
+    -34.6096,
+    -58.3888
+   ]
+  },
+  {
+   "title": "Midi-Milonga - Las Piernas — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "12:00",
+   "end": "16:00:00",
+   "stage": "2019 Rue Moreau",
+   "url": "https://laspiernastango.ca/#nos-activities",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Tango Express — Ottawa, ON",
+   "date": "2026-12-04",
+   "time": "12:10",
+   "end": "13:10:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFmRUcQDJwNRY1gqScPK_fHbu-WKR_N0D69b3v3BX-d3qiKA/viewform?usp=header",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Ottawa, ON",
+   "geo": [
+    45.4209,
+    -75.6901
+   ]
+  },
+  {
+   "title": "Tango, All Levels, Michelle Wald at Castle Hills — Austin, TX",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "end": "18:30:00",
+   "stage": "Castle Hill Fitness Gym & Spa",
+   "url": "https://www.esquinatango.org/community-classes/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "💃 Beginner Argentine Tango with Ricardo @ Austin Uptown — Austin, TX",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "end": "19:00:00",
+   "stage": "Austin Uptown Dance",
+   "url": "https://austintango.org/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "La Bohema — New York, NY",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "end": "22:30:00",
+   "stage": "Kings Dance Studio",
+   "url": "https://www.newyorktango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Tina Alternative Milonga Beg. Class — Washington, DC",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "end": "19:30:00",
+   "stage": "Bryant St Market",
+   "url": "https://www.eventbrite.com/e/argentine-tango-bryant-street-market-tickets-1087092736639?aff=ebdsoporgprofile",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Pasion Milonguera — New York, NY",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "end": "23:00:00",
+   "stage": "Church of St Paul & St Andrew",
+   "url": "https://www.eventbrite.com/e/pasion-milonguera-friday-december-4th-edition-tickets-2004684596593",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "💃 Advanced Argentine Tango with Ricardo @ Austin Uptown — Austin, TX",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "end": "19:45:00",
+   "stage": "Austin Uptown Dance",
+   "url": "https://austintango.org/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Feliz Navidad Milonga — Calgary, AB",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://besodetango.com/event/feliz-navidad-milonga/",
+   "type": "milonga",
+   "tz": "America/Edmonton",
+   "place": "Calgary, AB",
+   "geo": [
+    51.0456,
+    -114.0575
+   ]
+  },
+  {
+   "title": "Victoria's Milonga — New York, NY",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "end": "23:00:00",
+   "stage": "Ripley Grier Studios - Midtown",
+   "url": "https://victoriacodru.com/calendar",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Argentine Tango Lovers Milonga — New York, NY",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "end": "23:00:00",
+   "stage": "Mirelle's",
+   "url": "https://www.argentinetangolovers.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga - Tangusto (Bi-weekly) — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "end": "23:30:00",
+   "stage": "20 Rue Jacinthe",
+   "url": "https://www.facebook.com/tangusto3r",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Tina Alternative Free Milonga — Washington, DC",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "end": "22:00:00",
+   "stage": "Bryant St Market",
+   "url": "https://www.eventbrite.com/e/argentine-tango-bryant-street-market-tickets-1087092736639?aff=ebdsoporgprofile",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "TINA Alternative Free Milonga — Washington, DC",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "end": "22:00:00",
+   "stage": "Bryant St Market",
+   "url": "https://www.eventbrite.com/e/argentine-tango-bryant-street-market-tickets-1087092736639?aff=ebdsoporgprofile",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "💃 Intermediate Argentine Tango with Ricardo @ Austin Uptown — Austin, TX",
+   "date": "2026-12-04",
+   "time": "19:45",
+   "end": "20:30:00",
+   "stage": "Austin Uptown Dance",
+   "url": "https://austintango.org/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Break Tango Practice Corner Tango — Salt Lake City, UT",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "end": "22:00:00",
+   "stage": "2505 S State St",
+   "url": "https://wasatchtango.org/",
+   "type": "practica",
+   "venue": "Mountain West",
+   "tz": "America/Denver",
+   "place": "Salt Lake City, UT",
+   "geo": [
+    40.7596,
+    -111.8868
+   ]
+  },
+  {
+   "title": "Milonga - Las Piernas — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "end": "23:00:00",
+   "stage": "2019 Rue Moreau",
+   "url": "https://laspiernastango.ca/#nos-activities",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Pre-Milonga El Yeite Class — Washington, DC",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "end": "21:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "VTS: Workshops With Julio & Silvina (II) — Washington, DC",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "end": "21:30:00",
+   "stage": "Dance Studio Lioudmila",
+   "url": "http://viennatango.com/julio-silvina-2026",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Milonga - Tango Libre — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "20:15",
+   "end": "00:00:00",
+   "stage": "1650 Rue Marie-Anne Est",
+   "url": "http://www.tangolibre.ca/",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practica 🌊 Buena Onda 🌊 with Ricardo & Lindsey @ Austin Uptown Studio — Austin, TX",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "end": "22:00:00",
+   "stage": "Austin Uptown Dance",
+   "url": "https://austintango.org/",
+   "type": "practica",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Esa! Milonga — New York, NY",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "01:00:00",
+   "stage": "Ukrainian Private Ballroom",
+   "url": "https://www.marcosyflorencia.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga del Barrio — New York, NY",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "02:00:00",
+   "stage": "Hungarian House",
+   "url": "https://nytangoschool.nyc/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Tranochando Milonga w/Guillermo Merlo — Boston, MA",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "01:00:00",
+   "stage": "Dance Union Studio",
+   "url": "http://www.bostontango.org",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "Boston, MA",
+   "geo": [
+    42.3588,
+    -71.0578
+   ]
+  },
+  {
+   "title": "Milonga - MonTango — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "01:00:00",
+   "stage": "5588A Sherbrooke St W",
+   "url": "https://www.montango.ca/milongas-pr%C3%A1cticas",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Milonga - Cosy — Montréal, QC",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "01:00:00",
+   "stage": "1483 Avenue du Mont-Royal E",
+   "url": "https://cosy-montreal.com/milongas-de-montreal/",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Milonga El Yeite — Washington, DC",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "end": "01:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/milonga-el-yeite-fridays",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Milonga El Bulín — Washington, DC",
+   "date": "2026-12-04",
+   "time": "21:30",
+   "end": "01:30:00",
+   "stage": "18 Roth St",
+   "url": "https://sites.google.com/site/dctangocalendar/milonga-el-bulin",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
   }
  ]
 }
