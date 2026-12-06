@@ -16387,22 +16387,6 @@
    ]
   },
   {
-   "title": "TINA Alternative Free Milonga — Washington, DC",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "end": "22:00:00",
-   "stage": "Bryant St Market",
-   "url": "https://www.eventbrite.com/e/argentine-tango-bryant-street-market-tickets-1087092736639?aff=ebdsoporgprofile",
-   "type": "milonga",
-   "venue": "Mid-Atlantic & Carolinas",
-   "tz": "America/New_York",
-   "place": "Washington, DC",
-   "geo": [
-    38.8951,
-    -77.0364
-   ]
-  },
-  {
    "title": "💃 Intermediate Argentine Tango with Ricardo @ Austin Uptown — Austin, TX",
    "date": "2026-12-04",
    "time": "19:45",
@@ -16624,6 +16608,497 @@
    "geo": [
     38.8951,
     -77.0364
+   ]
+  },
+  {
+   "venue": "Buenos Aires Tours",
+   "type": "tour",
+   "url": "https://allevents.in/buenos-aires/the-tango-adventure-to-buenos-aires-december-2026/200029206921015",
+   "title": "The Tango Adventure to Buenos Aires · Silvia Askenazi Tango (San Pedro, CA) — Buenos Aires, Argentina",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Buenos Aires, Argentina",
+   "geo": [
+    -34.6096,
+    -58.3888
+   ]
+  },
+  {
+   "title": "Mariela's Practica — New York, NY",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "end": "14:00:00",
+   "stage": "Emmanuel Pierre-Antoine Dance Studio",
+   "url": "https://tango-flow.com/",
+   "type": "practica",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Virginia Vasconi Classes — Seattle, WA",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "Dance Underground",
+   "url": "https://www.google.com/url?q=https://virginiavasconi.com&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw1u2Gz-QhaeYB0Sq4H3dNJ8",
+   "type": "class",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "Milonga - Tangueria — Montréal, QC",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "6396 Rue St-Hubert",
+   "url": "http://www.tangueria.org/",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Practilonga - Tango Club Rive Nord — Montréal, QC",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "end": "16:00:00",
+   "stage": "Grand Studio",
+   "url": "https://tangoclubrivenord.com/practilonga-2/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Tango, Beginner Level with Monica Caivano & Gustavo Simplis at Esquina Tango — Austin, TX",
+   "date": "2026-12-05",
+   "time": "13:30",
+   "end": "14:30:00",
+   "stage": "EsquinaTango",
+   "url": "https://www.esquinatango.org/classes/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Practica - Tango Rico — Montréal, QC",
+   "date": "2026-12-05",
+   "time": "13:30",
+   "end": "16:00:00",
+   "stage": "1154 Av. Victoria studio u",
+   "url": "https://tangorico.com/boutique/fr/Evenement/la-practica-de-tango-rico-a-st-lambert-p435c97/",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "DC Queer Tango Collective Free Open Práctica — Washington, DC",
+   "date": "2026-12-05",
+   "time": "13:30",
+   "end": "15:00:00",
+   "stage": "Cultural Arts Center",
+   "url": "https://www.google.com/url?q=https://www.dcqueertangocollective.com/community-norms&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw0AjNbXCsgmLrmeXB1Eyoq5",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "VTS: Workshops With Julio & Silvina (Iii) — Washington, DC",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "end": "15:30:00",
+   "stage": "Vienna Tango School",
+   "url": "https://sites.google.com/site/dctangocalendar/vienna-tango-school",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - Beg. Level 1 series — Washington, DC",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington - BEG. Level 1 series — Washington, DC",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "end": "15:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Tango, Intermediate Level with Monica Caivano & Gustavo Simplis at Esquina Tango — Austin, TX",
+   "date": "2026-12-05",
+   "time": "14:30",
+   "end": "15:30:00",
+   "stage": "EsquinaTango",
+   "url": "https://www.esquinatango.org/classes/",
+   "type": "class",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Practica - Las Piernas — Montréal, QC",
+   "date": "2026-12-05",
+   "time": "14:30",
+   "end": "17:30:00",
+   "stage": "2019 Rue Moreau",
+   "url": "https://laspiernastango.ca/#nos-activities",
+   "type": "practica",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
+   ]
+  },
+  {
+   "title": "Gwu Saturday Tango Free Práctica — Washington, DC",
+   "date": "2026-12-05",
+   "time": "14:30",
+   "end": "17:00:00",
+   "stage": "Mitchell Hall",
+   "url": "https://sites.google.com/site/dctangocalendar/saturday-tango-practica",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "GWU Saturday Tango Free Práctica — Washington, DC",
+   "date": "2026-12-05",
+   "time": "14:30",
+   "end": "17:00:00",
+   "stage": "Mitchell Hall",
+   "url": "https://sites.google.com/site/dctangocalendar/saturday-tango-practica",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "DC Queer Tango Collective - Intermediate-Level Class, with Olga and José — Washington, DC",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "end": "16:30:00",
+   "stage": "Cultural Arts Center",
+   "url": "https://www.eventbrite.com/e/queer-tango-intermediate-class-with-olga-and-jose-tickets-2003588590409",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "ArTS of Greater Washington Open Práctica — Washington, DC",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "end": "16:00:00",
+   "stage": "5608 Randolph Road",
+   "url": "https://sites.google.com/site/dctangocalendar/artsofgreaterwashington",
+   "type": "practica",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "VTS: Workshops With Julio & Silvina (IV) — Washington, DC",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "end": "17:30:00",
+   "stage": "Vienna Tango School",
+   "url": "https://sites.google.com/site/dctangocalendar/vienna-tango-school",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "UT End of Semester Milonga w. Performance — Austin, TX",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "end": "22:00:00",
+   "url": "https://austintango.org/",
+   "type": "milonga",
+   "venue": "Texas, the South & Midwest",
+   "tz": "America/Chicago",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "title": "Milonga Fernet — New York, NY",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "end": "00:00:00",
+   "stage": "Allied Performing Arts Center",
+   "url": "https://www.tangoflow.club/services-2",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Practica Del Mundo — New York, NY",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "end": "21:30:00",
+   "stage": "Rogers Dance Center",
+   "url": "https://www.newyorktango.com/",
+   "type": "practica",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga de Mis Amores — New York, NY",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "end": "00:00:00",
+   "stage": "Paramus Fire House Co No 4",
+   "url": "https://tangoschool.nyc/events-booking/milongas/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "On Break: Pre-Milonga Lesson — Washington, DC",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "end": "20:00:00",
+   "stage": "Clarendon Presbyterian Church",
+   "url": "https://sites.google.com/site/dctangocalendar/siempre-es-carnaval",
+   "type": "class",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Milonga sin nombre — Salt Lake City, UT",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "23:00:00",
+   "stage": "700 N 200 W",
+   "url": "https://venmo.com/Wasatch-Tango",
+   "type": "milonga",
+   "venue": "Mountain West",
+   "tz": "America/Denver",
+   "place": "Salt Lake City, UT",
+   "geo": [
+    40.7596,
+    -111.8868
+   ]
+  },
+  {
+   "title": "Mala Leche — New York, NY",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "01:00:00",
+   "stage": "You Should Be Dancing",
+   "url": "https://www.adamandcikotango.com/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "New York, NY",
+   "geo": [
+    40.7127,
+    -74.006
+   ]
+  },
+  {
+   "title": "Milonga Nueva — Boston, MA",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "01:00:00",
+   "stage": "Dance Union Studio",
+   "url": "https://www.facebook.com/groups/milonganueva/",
+   "type": "milonga",
+   "venue": "New York & New England",
+   "tz": "America/New_York",
+   "place": "Boston, MA",
+   "geo": [
+    42.3588,
+    -71.0578
+   ]
+  },
+  {
+   "title": "Tango Esta Noches Milonga — Washington, DC",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "00:00:00",
+   "stage": "Homewood Friends",
+   "url": "https://www.google.com/url?q=https://sites.google.com/site/dctangocalendar/tango-esta-noche&amp;sa=D&amp;source=calendar&amp;usd=2&amp;usg=AOvVaw2YCUp2o08RtE73q9Nh1eXr",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "On Break: Milonga Para Todos — Washington, DC",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "00:00:00",
+   "stage": "Clarendon Presbyterian Church",
+   "url": "https://sites.google.com/site/dctangocalendar/siempre-es-carnaval",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Milonga Abrazo with a special performance by Julio Alvarez & Silvina Tse — Washington, DC",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "end": "00:00:00",
+   "stage": "303C Mill St NE",
+   "url": "https://lnk.gobecreativ.com/events/abrazo-dec26",
+   "type": "milonga",
+   "venue": "Mid-Atlantic & Carolinas",
+   "tz": "America/New_York",
+   "place": "Washington, DC",
+   "geo": [
+    38.8951,
+    -77.0364
+   ]
+  },
+  {
+   "title": "Saturday Night Milonga at Dance Underground DJ: Jiyub Lee — Seattle, WA",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "end": "00:00:00",
+   "url": "https://www.allseattletango.com/",
+   "type": "milonga",
+   "venue": "Pacific Northwest",
+   "tz": "America/Los_Angeles",
+   "place": "Seattle, WA",
+   "geo": [
+    47.6038,
+    -122.3301
+   ]
+  },
+  {
+   "title": "Milonga - Studio Tango — Montréal, QC",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "end": "02:00:00",
+   "stage": "7755 boul St Laurent",
+   "url": "https://studiotango.ca/milonga-products/saturday-night-the-tsc-milonga",
+   "type": "milonga",
+   "venue": "Canada",
+   "tz": "America/Toronto",
+   "place": "Montréal, QC",
+   "geo": [
+    45.5032,
+    -73.5698
    ]
   }
  ]
